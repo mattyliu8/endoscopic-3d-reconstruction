@@ -67,7 +67,7 @@ python run_real8.py --help
 | `--image-dir` | `ENDO_IMAGE_DIR` | override the frame folder |
 | `--depth-dir` | `ENDO_DEPTH_DIR` | override the depth folder |
 | `--out-dir` | `ENDO_OUT_DIR` | override a script's output directory |
-| `--vis-dirs` | | OneSLAM `vis/` folders for `inspect_oneslam_vis.py` |
+| `--vis-dirs` | | optional OneSLAM `vis/` folders (unused by the scripts here) |
 
 Defaults are relative to the checkout, so a checkout laid out with the input
 trees alongside the scripts also works with no flags. Example:

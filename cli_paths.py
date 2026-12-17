@@ -51,7 +51,7 @@ def parse_paths(description="Reproduce an experiment from the paper"):
     _flag(ap, "out_dir", "ENDO_OUT_DIR", None,
           "Override this script's output directory")
     ap.add_argument("--vis-dirs", nargs="*", default=None,
-                    help="OneSLAM vis/ folders to inspect (inspect_oneslam_vis.py)")
+                    help="Optional OneSLAM vis/ folders to inspect")
     args, _unknown = ap.parse_known_args()
 
     P = SimpleNamespace()
