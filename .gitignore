@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editor / OS
+*.swp
+.DS_Store
+*.log
+*.bak
+*.tmp
+
+# Clinical data and third-party inputs (NOT distributed)
+data/
+outputs/
+oneslam_2out/
+ieee_template/
+tools/
+
+# Reconstruction outputs and intermediate arrays
+out_real*/
+out_selftest/
+out_mask/
+*.ply
+*.npy
+*.npz
+*.pickle
+*.pkl
